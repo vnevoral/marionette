@@ -1,9 +1,8 @@
 ---
+name: new-requirement
 description: "Records or updates one requirement in docs/requirements/requirements.md"
-name: "New requirement"
-agent: "agent"
+disable-model-invocation: true
 ---
-
 Record a new or updated requirement in
 [docs/requirements/requirements.md](../../docs/requirements/requirements.md).
 
