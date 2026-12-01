@@ -1,9 +1,8 @@
 ---
+name: new-adr
 description: "Proposes a new architecture decision record (ADR)"
-name: "New ADR"
-agent: "agent"
+disable-model-invocation: true
 ---
-
 Propose a new architecture decision according to the
 [template](../../docs/architecture/decisions/template.md).
 

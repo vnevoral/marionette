@@ -1,9 +1,8 @@
 ---
+name: plan-a-block
 description: "Breaks down a roadmap phase into a concrete implementation block"
-name: "Plan a block"
-agent: "agent"
+disable-model-invocation: true
 ---
-
 Break down the given phase/topic from
 [docs/plans/roadmap.md](../../docs/plans/roadmap.md) into one or more
 concrete implementation blocks according to the

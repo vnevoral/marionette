@@ -1,9 +1,8 @@
 ---
+name: implement-block
 description: "Implements one approved implementation block incl. tests"
-name: "Implement block"
-agent: "agent"
+disable-model-invocation: true
 ---
-
 Implement one specific implementation block from `docs/plans/blocks/`.
 
 Follow the [shared development workflow](../../docs/devops/development-workflow.md)
